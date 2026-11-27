@@ -1,0 +1,8 @@
+2026-11-27 17:34:53.422871-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "CONVENIO" no encontrada
+Table "CONVENIO" not found; SQL statement:
+SELECT * FROM CONVENIO [42102-252]
+2026-11-27 17:48:33.116473-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "VENTAS" no encontrada
+Table "VENTAS" not found; SQL statement:
+SELECT * FROM VENTAS [42102-252]
